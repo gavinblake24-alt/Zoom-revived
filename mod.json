@@ -26,7 +26,7 @@
 			"description": "How far you can zoom in (10 = 10x bigger).",
 			"default": 10.0,
 			"min": 2.0,
-			"max": 50.0
+			"max": 1000.0
 		},
 		"smooth-zoom": {
 			"type": "bool",
@@ -73,7 +73,7 @@
 			"type": "bool",
 			"name": "Show controls hint",
 			"description": "Shows a small line of controls at the bottom while the menu is hidden.",
-			"default": true
+			"default": false
 		}
 	}
 }
